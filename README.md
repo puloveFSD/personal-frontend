@@ -1,2 +1,3 @@
 # personal-frontend
-Angular Front end for Personal Website
+React 
+Front End for Personal Blog Page
